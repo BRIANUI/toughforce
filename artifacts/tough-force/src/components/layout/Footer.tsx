@@ -8,12 +8,18 @@ export function Footer() {
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           <div>
-            <Link href="/" className="inline-flex mb-6">
-              <img
-                src={logoPath}
-                alt="Tough Force Security Solutions"
-                className="h-20 w-auto object-contain"
-              />
+            <Link href="/" className="inline-flex mb-6 group">
+              <div className="relative p-1.5">
+                <span className="absolute top-0 left-0 w-4 h-4 border-t-2 border-l-2 border-primary/70 transition-all duration-300 group-hover:border-primary group-hover:w-5 group-hover:h-5" />
+                <span className="absolute top-0 right-0 w-4 h-4 border-t-2 border-r-2 border-primary/70 transition-all duration-300 group-hover:border-primary group-hover:w-5 group-hover:h-5" />
+                <span className="absolute bottom-0 left-0 w-4 h-4 border-b-2 border-l-2 border-primary/70 transition-all duration-300 group-hover:border-primary group-hover:w-5 group-hover:h-5" />
+                <span className="absolute bottom-0 right-0 w-4 h-4 border-b-2 border-r-2 border-primary/70 transition-all duration-300 group-hover:border-primary group-hover:w-5 group-hover:h-5" />
+                <img
+                  src={logoPath}
+                  alt="Tough Force Security Solutions"
+                  className="h-20 w-auto object-contain block"
+                />
+              </div>
             </Link>
             <p className="text-sm mb-6 leading-relaxed">
               Making cities, businesses & lives safer. Professional private security solutions you can trust across Kenya.

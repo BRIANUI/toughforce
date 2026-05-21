@@ -52,12 +52,18 @@ export function Navbar() {
         }`}
       >
         <div className="container mx-auto px-4 h-20 flex items-center justify-between">
-          <Link href="/" className="flex items-center" data-testid="link-home-logo">
-            <img
-              src={logoPath}
-              alt="Tough Force Security Solutions"
-              className="h-12 w-auto object-contain md:h-14"
-            />
+          <Link href="/" className="flex items-center group" data-testid="link-home-logo">
+            <div className="relative p-1">
+              <span className="absolute top-0 left-0 w-3 h-3 border-t-2 border-l-2 border-primary transition-all duration-300 group-hover:w-4 group-hover:h-4" />
+              <span className="absolute top-0 right-0 w-3 h-3 border-t-2 border-r-2 border-primary transition-all duration-300 group-hover:w-4 group-hover:h-4" />
+              <span className="absolute bottom-0 left-0 w-3 h-3 border-b-2 border-l-2 border-primary transition-all duration-300 group-hover:w-4 group-hover:h-4" />
+              <span className="absolute bottom-0 right-0 w-3 h-3 border-b-2 border-r-2 border-primary transition-all duration-300 group-hover:w-4 group-hover:h-4" />
+              <img
+                src={logoPath}
+                alt="Tough Force Security Solutions"
+                className="h-11 w-auto object-contain md:h-13 block"
+              />
+            </div>
           </Link>
 
           <nav className="hidden lg:flex items-center gap-6">
