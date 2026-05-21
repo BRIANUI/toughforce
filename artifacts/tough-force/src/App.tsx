@@ -12,10 +12,8 @@ import About from "@/pages/about";
 import Services from "@/pages/services";
 import Industries from "@/pages/industries";
 import FAQ from "@/pages/faq";
-import Blog from "@/pages/blog";
 import Contact from "@/pages/contact";
 import RequestQuote from "@/pages/request-quote";
-import Careers from "@/pages/careers";
 
 const queryClient = new QueryClient();
 
@@ -30,10 +28,8 @@ function Router() {
           <Route path="/services" component={Services} />
           <Route path="/industries" component={Industries} />
           <Route path="/faq" component={FAQ} />
-          <Route path="/blog" component={Blog} />
           <Route path="/contact" component={Contact} />
           <Route path="/request-quote" component={RequestQuote} />
-          <Route path="/careers" component={Careers} />
           <Route component={NotFound} />
         </Switch>
       </main>
