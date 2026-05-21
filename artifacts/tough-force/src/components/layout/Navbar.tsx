@@ -1,7 +1,8 @@
 import { Link, useLocation } from "wouter";
 import { useState, useEffect } from "react";
-import { Menu, X, Shield, Phone } from "lucide-react";
+import { Menu, X, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import logoPath from "@/assets/logo-transparent.png";
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -33,26 +34,34 @@ export function Navbar() {
 
   return (
     <>
-      <div className="bg-primary text-primary-foreground py-2 px-4 text-sm font-medium flex justify-between items-center z-50 relative">
+      {/* Emergency banner — deep navy blue */}
+      <div className="bg-accent text-accent-foreground py-2 px-4 text-sm font-medium flex justify-between items-center z-50 relative">
         <div className="container mx-auto flex justify-between items-center">
-          <span className="hidden sm:inline-block">Emergency Response: 24/7 Nationwide Coverage</span>
-          <span className="sm:hidden">24/7 Emergency Response</span>
+          <span className="hidden sm:inline-block font-semibold tracking-wide">Emergency Response: 24/7 Nationwide Coverage Across Kenya</span>
+          <span className="sm:hidden font-semibold">24/7 Emergency Response</span>
           <div className="flex items-center gap-4">
-            <span className="flex items-center gap-2"><Phone className="h-4 w-4" /> 0711 082 124</span>
+            <span className="flex items-center gap-2 font-bold"><Phone className="h-4 w-4" /> 0711 082 124</span>
           </div>
         </div>
       </div>
+
       <header
         className={`sticky top-0 z-40 w-full transition-all duration-300 ${
-          isScrolled ? "bg-background/95 backdrop-blur-md border-b border-border shadow-md" : "bg-background border-b border-transparent"
+          isScrolled
+            ? "bg-background/95 backdrop-blur-md border-b border-border shadow-lg"
+            : "bg-background border-b border-transparent"
         }`}
       >
         <div className="container mx-auto px-4 h-20 flex items-center justify-between">
-          <Link href="/" className="flex items-center gap-2">
-            <Shield className="h-8 w-8 text-primary" />
-            <div className="flex flex-col">
-              <span className="font-bold text-xl tracking-tight leading-none text-foreground uppercase">TOUGH FORCE</span>
-              <span className="text-primary text-[10px] font-bold tracking-widest leading-none">SECURITY</span>
+          <Link href="/" className="flex items-center gap-3" data-testid="link-home-logo">
+            <img
+              src={logoPath}
+              alt="Tough Force Security Solutions Logo"
+              className="h-14 w-14 object-contain"
+            />
+            <div className="flex flex-col leading-tight">
+              <span className="font-black text-lg tracking-tight text-primary uppercase leading-none">TOUGH FORCE</span>
+              <span className="text-accent text-[9px] font-black tracking-[0.2em] uppercase leading-none mt-0.5">SECURITY SOLUTIONS</span>
             </div>
           </Link>
 
@@ -61,14 +70,19 @@ export function Navbar() {
               <Link
                 key={link.href}
                 href={link.href}
-                className={`text-sm font-medium transition-colors hover:text-primary ${
+                className={`text-sm font-semibold transition-colors hover:text-primary ${
                   location === link.href ? "text-primary" : "text-muted-foreground"
                 }`}
+                data-testid={`link-nav-${link.label.toLowerCase().replace(" ", "-")}`}
               >
                 {link.label}
               </Link>
             ))}
-            <Button asChild className="ml-4 bg-primary text-primary-foreground hover:bg-primary/90">
+            <Button
+              asChild
+              className="ml-4 bg-primary text-primary-foreground hover:bg-primary/85 font-bold shadow-md shadow-primary/30"
+              data-testid="button-request-quote"
+            >
               <Link href="/request-quote">Request Quote</Link>
             </Button>
           </nav>
@@ -76,6 +90,8 @@ export function Navbar() {
           <button
             className="lg:hidden p-2 text-foreground"
             onClick={() => setIsOpen(!isOpen)}
+            data-testid="button-mobile-menu"
+            aria-label="Toggle mobile menu"
           >
             {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </button>
@@ -89,14 +105,15 @@ export function Navbar() {
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`text-base font-medium py-2 border-b border-border/50 ${
+                  className={`text-base font-semibold py-2 border-b border-border/50 ${
                     location === link.href ? "text-primary" : "text-muted-foreground"
                   }`}
+                  data-testid={`link-mobile-${link.label.toLowerCase().replace(" ", "-")}`}
                 >
                   {link.label}
                 </Link>
               ))}
-              <Button asChild className="mt-4 bg-primary text-primary-foreground w-full">
+              <Button asChild className="mt-4 bg-primary text-primary-foreground font-bold w-full">
                 <Link href="/request-quote">Request Quote</Link>
               </Button>
             </nav>

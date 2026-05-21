@@ -45,40 +45,40 @@
 }
 
 :root {
-  /* Dark navy blue base */
-  --background: 226 50% 8%; 
+  /* Deep dark navy base — matches logo dark blue undertone */
+  --background: 228 52% 7%;
   /* White text */
   --foreground: 0 0% 100%;
 
-  /* Subtle border, slightly lighter than background */
-  --border: 226 30% 15%;
-  --input: 226 30% 18%;
-  --ring: 45 68% 47%; /* Gold ring */
+  /* Borders — slightly lighter navy */
+  --border: 228 35% 16%;
+  --input: 228 35% 19%;
+  --ring: 2 78% 51%; /* Red ring */
 
   /* Glassmorphism card background */
-  --card: 226 40% 10%;
+  --card: 228 44% 10%;
   --card-foreground: 0 0% 100%;
-  --card-border: 45 68% 47%; /* Gold accents */
+  --card-border: 231 64% 35%; /* Navy blue accent borders */
 
-  --popover: 226 50% 8%;
+  --popover: 228 52% 7%;
   --popover-foreground: 0 0% 100%;
-  --popover-border: 226 30% 15%;
+  --popover-border: 228 35% 16%;
 
-  /* Gold */
-  --primary: 45 68% 47%;
-  --primary-foreground: 226 50% 8%;
+  /* PRIMARY: Logo red — "TOUGH FORCE" red */
+  --primary: 2 78% 51%;
+  --primary-foreground: 0 0% 100%;
 
-  /* Dark navy accents */
-  --secondary: 226 30% 15%;
+  /* SECONDARY: Dark navy sections */
+  --secondary: 228 35% 14%;
   --secondary-foreground: 0 0% 100%;
 
   /* Muted */
-  --muted: 226 20% 20%;
-  --muted-foreground: 226 10% 70%;
+  --muted: 228 25% 20%;
+  --muted-foreground: 228 15% 65%;
 
-  /* Accent */
-  --accent: 45 68% 47%;
-  --accent-foreground: 226 50% 8%;
+  /* ACCENT: Logo navy blue — "SECURITY SOLUTIONS" deep blue */
+  --accent: 231 64% 35%;
+  --accent-foreground: 0 0% 100%;
 
   /* Destructive */
   --destructive: 0 84% 60%;
@@ -91,25 +91,25 @@
 }
 
 .dark {
-  --background: 226 50% 8%;
+  --background: 228 52% 7%;
   --foreground: 0 0% 100%;
-  --border: 226 30% 15%;
-  --input: 226 30% 18%;
-  --ring: 45 68% 47%;
-  --card: 226 40% 10%;
+  --border: 228 35% 16%;
+  --input: 228 35% 19%;
+  --ring: 2 78% 51%;
+  --card: 228 44% 10%;
   --card-foreground: 0 0% 100%;
-  --card-border: 45 68% 47%;
-  --popover: 226 50% 8%;
+  --card-border: 231 64% 35%;
+  --popover: 228 52% 7%;
   --popover-foreground: 0 0% 100%;
-  --popover-border: 226 30% 15%;
-  --primary: 45 68% 47%;
-  --primary-foreground: 226 50% 8%;
-  --secondary: 226 30% 15%;
+  --popover-border: 228 35% 16%;
+  --primary: 2 78% 51%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 228 35% 14%;
   --secondary-foreground: 0 0% 100%;
-  --muted: 226 20% 20%;
-  --muted-foreground: 226 10% 70%;
-  --accent: 45 68% 47%;
-  --accent-foreground: 226 50% 8%;
+  --muted: 228 25% 20%;
+  --muted-foreground: 228 15% 65%;
+  --accent: 231 64% 35%;
+  --accent-foreground: 0 0% 100%;
   --destructive: 0 84% 60%;
   --destructive-foreground: 0 0% 100%;
 }
