@@ -1,0 +1,38 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "a1647ASXGJhLUcGZ37O_s"
+uri = "file://artifacts/tough-force/public/images/hero-bg.png"
+type = "image"
+title = "Hero background security guards"
+
+[[generated]]
+id = "5BH1oJlXaGiKmDVW7K1Lf"
+uri = "file://artifacts/tough-force/public/images/about-team.png"
+type = "image"
+title = "About section security team"
+
+[[generated]]
+id = "ByKC0dUjx5hVyL6Y15wlP"
+uri = "file://artifacts/tough-force/public/images/service-manned-guarding.png"
+type = "image"
+title = "Manned guarding service"
+
+[[generated]]
+id = "NIfeNCQiG6mbr4nA8e4xh"
+uri = "file://artifacts/tough-force/public/images/service-cctv.png"
+type = "image"
+title = "CCTV Installation service"
+
+[[generated]]
+id = "3gVYsu5a6yQDmVbmjrAkT"
+uri = "file://artifacts/tough-force/public/images/service-vip.png"
+type = "image"
+title = "VIP Protection service"
+
+[[generated]]
+id = "utAEZlb0ESQpn0rK8FLqf"
+uri = "file://artifacts/tough-force/public/images/service-corporate.png"
+type = "image"
+title = "Corporate Security service"

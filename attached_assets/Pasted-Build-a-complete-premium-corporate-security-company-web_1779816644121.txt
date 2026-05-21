@@ -1,0 +1,196 @@
+Build a complete premium corporate security company website called "Tough Force Security" for a Kenyan private security company.
+
+Company Details:
+
+Company Name: Tough Force Security
+
+Tagline:
+"Making cities, businesses & lives safer"
+
+Official Phone:
+0711082124
+
+WhatsApp:
+0737739547
+
+Location:
+Ibada Plaza Suite 1C, Kenya
+
+Coverage:
+Operating nationwide across Kenya
+
+Goal:
+
+Create a premium, modern, enterprise-level security company website focused on trust, professionalism, authority, and lead generation. The website should look comparable to premium corporate security companies.
+
+Technology Stack:
+
+Frontend:
+- React
+- Tailwind CSS
+- Framer Motion animations
+
+Backend:
+- Node.js + Express
+
+Database:
+- Firebase
+
+Requirements:
+
+Create these pages:
+
+1. Home
+2. About Us
+3. Services
+4. Industries Served
+5. Careers
+6. Contact Us
+7. Request Quote
+8. FAQ
+9. Blog Placeholder
+
+Design Requirements:
+
+- Dark navy blue + black + white + gold branding
+- Premium corporate UI
+- Mobile responsive
+- Sticky navbar
+- Glassmorphism cards
+- Smooth animations
+- Scroll reveal effects
+- Professional typography
+- Modern icons
+- Hover animations
+- Loading animations
+- WhatsApp floating button
+- SEO optimized
+- Fast loading
+- Lazy image loading
+
+Hero Section:
+
+Headline:
+
+"Professional Security Solutions You Can Trust"
+
+Subheadline:
+
+"Protecting businesses, homes, institutions and communities across Kenya with reliable, professional and customized security services."
+
+Buttons:
+
+- Request Security Assessment
+- Contact Us
+
+Add animated statistics:
+
+- Clients Protected
+- Security Personnel
+- Years Experience
+- Response Coverage Areas
+
+About Section:
+
+Tough Force Security is a professional private security company committed to delivering reliable, customized and high-quality security solutions across Kenya. We combine trained personnel, modern technology and customer-focused service to create safer businesses, communities and lives.
+
+Mission:
+
+"To exceed our clients' specific and customized security needs by delivering the highest quality professional private security services based on trust and confidence."
+
+Vision:
+
+"To be the most sought-after private security company in the region driven by values and by exceeding our customers' expectations and strengthening client-agency partnerships."
+
+Core Values:
+
+- Integrity
+- Teamwork
+- Innovation
+- Client Centric
+- Passion For Excellence
+- Quality Partnerships
+- Environmental Responsibility
+
+Services:
+
+- Manned Guarding
+- CCTV Installation
+- Alarm Response
+- Corporate Security
+- Residential Security
+- Mobile Patrol
+- Event Security
+- VIP Protection
+- Access Control
+- Security Consultancy
+
+Industries Served:
+
+- Banks
+- Schools
+- Hospitals
+- Warehouses
+- Offices
+- Construction Sites
+- Hotels
+- Estates
+- Government Institutions
+- Retail Businesses
+
+Careers Page:
+
+Include job application form with:
+
+- Name
+- Email
+- Phone
+- Position Applying
+- CV Upload
+- Experience
+- Message
+
+Store submissions in Firebase.
+
+Request Quote Form:
+
+Fields:
+
+- Name
+- Company
+- Email
+- Phone
+- Service Needed
+- Location
+- Budget
+- Message
+
+Contact Page:
+
+Phone:
+0711082124
+
+WhatsApp:
+0737739547
+
+Location:
+Ibada Plaza Suite 1C
+
+Add embedded map placeholder.
+
+Footer:
+
+Include quick links, services, contacts, WhatsApp integration and social media icons.
+
+Extra Features:
+
+- FAQ section
+- Testimonials carousel
+- Live emergency banner
+- Floating WhatsApp chat
+- Firebase form submissions
+- Email notifications
+- Dark mode support
+- Professional security image placeholders
+
+Generate the entire application structure, components, pages, backend API routes, Firebase integration, and production-ready code.
