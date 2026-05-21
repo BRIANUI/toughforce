@@ -87,7 +87,7 @@ export default function RequestQuote() {
         description="Get a customized security proposal tailored to your specific needs and environment."
       />
 
-      <section className="py-24 bg-background">
+      <section className="py-10 md:py-20 bg-background">
         <div className="container mx-auto px-4 max-w-4xl">
           <ScrollReveal>
             <div className="bg-card border border-border p-8 md:p-12 rounded-2xl relative overflow-hidden shadow-2xl">

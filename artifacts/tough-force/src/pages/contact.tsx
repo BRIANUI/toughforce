@@ -60,7 +60,7 @@ export default function Contact() {
         description="Get in touch with our security experts for inquiries, support, or emergency assistance."
       />
 
-      <section className="py-24 bg-background">
+      <section className="py-12 md:py-20 bg-background">
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
             <div className="lg:col-span-4">

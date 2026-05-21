@@ -52,16 +52,12 @@ export function Navbar() {
         }`}
       >
         <div className="container mx-auto px-4 h-20 flex items-center justify-between">
-          <Link href="/" className="flex items-center gap-3" data-testid="link-home-logo">
+          <Link href="/" className="flex items-center" data-testid="link-home-logo">
             <img
               src={logoPath}
-              alt="Tough Force Security Solutions Logo"
-              className="h-14 w-14 object-contain"
+              alt="Tough Force Security Solutions"
+              className="h-12 w-auto object-contain md:h-14"
             />
-            <div className="flex flex-col leading-tight">
-              <span className="font-black text-lg tracking-tight text-primary uppercase leading-none">TOUGH FORCE</span>
-              <span className="text-accent text-[9px] font-black tracking-[0.2em] uppercase leading-none mt-0.5">SECURITY SOLUTIONS</span>
-            </div>
           </Link>
 
           <nav className="hidden lg:flex items-center gap-6">

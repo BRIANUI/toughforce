@@ -49,7 +49,7 @@ export default function FAQ() {
         description="Find answers to common questions about our security services, operations, and policies."
       />
 
-      <section className="py-24 bg-background">
+      <section className="py-10 md:py-20 bg-background">
         <div className="container mx-auto px-4 max-w-4xl">
           {categories.length > 0 ? (
             categories.map((category, idx) => (

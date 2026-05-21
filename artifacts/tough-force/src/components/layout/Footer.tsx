@@ -8,16 +8,12 @@ export function Footer() {
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           <div>
-            <Link href="/" className="flex items-center gap-3 mb-6">
+            <Link href="/" className="inline-flex mb-6">
               <img
                 src={logoPath}
                 alt="Tough Force Security Solutions"
-                className="h-16 w-16 object-contain"
+                className="h-20 w-auto object-contain"
               />
-              <div className="flex flex-col leading-tight">
-                <span className="font-black text-lg tracking-tight text-primary uppercase leading-none">TOUGH FORCE</span>
-                <span className="text-accent text-[9px] font-black tracking-[0.2em] uppercase leading-none mt-0.5">SECURITY SOLUTIONS</span>
-              </div>
             </Link>
             <p className="text-sm mb-6 leading-relaxed">
               Making cities, businesses & lives safer. Professional private security solutions you can trust across Kenya.

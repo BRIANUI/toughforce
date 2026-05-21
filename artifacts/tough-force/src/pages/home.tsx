@@ -73,7 +73,7 @@ export default function Home() {
       </section>
 
       {/* Stats Section */}
-      <section className="py-12 bg-secondary border-b border-border relative z-20 -mt-12 mx-4 md:mx-auto container rounded-lg shadow-2xl">
+      <section className="py-8 md:py-12 bg-secondary border-b border-border relative z-20 -mt-8 md:-mt-12 mx-3 md:mx-auto container rounded-lg shadow-2xl">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 px-6">
           {stats.map((stat, i) => (
             <ScrollReveal key={i} delay={i * 0.1} className="text-center group">
@@ -90,10 +90,10 @@ export default function Home() {
       </section>
 
       {/* Services Preview */}
-      <section className="py-24 bg-background">
+      <section className="py-12 md:py-20 bg-background">
         <div className="container mx-auto px-4">
           <ScrollReveal>
-            <div className="text-center mb-16">
+            <div className="text-center mb-10 md:mb-16">
               <h2 className="text-primary font-bold tracking-widest text-sm uppercase mb-2">Our Services</h2>
               <h3 className="text-3xl md:text-5xl font-bold text-foreground mb-4">Comprehensive Protection</h3>
               <p className="text-muted-foreground max-w-2xl mx-auto">Tailored security solutions designed to meet the unique challenges of your environment.</p>
@@ -129,9 +129,9 @@ export default function Home() {
       </section>
 
       {/* About Teaser */}
-      <section className="py-24 bg-secondary">
+      <section className="py-12 md:py-20 bg-secondary">
         <div className="container mx-auto px-4">
-          <div className="flex flex-col lg:flex-row items-center gap-16">
+          <div className="flex flex-col lg:flex-row items-center gap-8 md:gap-16">
             <div className="w-full lg:w-1/2">
               <ScrollReveal direction="right">
                 <div className="relative rounded-2xl overflow-hidden aspect-[4/3] border border-border">
@@ -172,7 +172,7 @@ export default function Home() {
       </section>
 
       {/* Industries Marquee */}
-      <section className="py-20 bg-background border-y border-border overflow-hidden">
+      <section className="py-10 md:py-16 bg-background border-y border-border overflow-hidden">
         <div className="container mx-auto px-4 mb-10 text-center">
           <ScrollReveal>
             <h2 className="text-2xl md:text-3xl font-bold text-foreground">Trusted Across All Industries</h2>
@@ -190,7 +190,7 @@ export default function Home() {
       </section>
 
       {/* Testimonials */}
-      <section className="py-24 bg-card border-b border-border">
+      <section className="py-12 md:py-20 bg-card border-b border-border">
         <div className="container mx-auto px-4">
           <ScrollReveal>
             <div className="text-center mb-16">
@@ -242,7 +242,7 @@ export default function Home() {
       </section>
 
       {/* CTA */}
-      <section className="py-24 bg-primary relative overflow-hidden">
+      <section className="py-14 md:py-24 bg-primary relative overflow-hidden">
         <div className="absolute inset-0 bg-[url('/images/hero-bg.png')] bg-cover bg-center opacity-10 mix-blend-overlay" />
         <div className="container mx-auto px-4 text-center relative z-10">
           <ScrollReveal>

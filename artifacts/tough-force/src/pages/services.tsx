@@ -75,7 +75,7 @@ export default function Services() {
         description="Comprehensive, customized security solutions designed to protect your assets, personnel, and peace of mind."
       />
 
-      <section className="py-24 bg-background">
+      <section className="py-12 md:py-20 bg-background">
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {services.map((service, i) => (
@@ -112,7 +112,7 @@ export default function Services() {
       </section>
 
       {/* Banner */}
-      <section className="py-16 bg-secondary border-y border-border">
+      <section className="py-10 md:py-16 bg-secondary border-y border-border">
         <div className="container mx-auto px-4 text-center">
           <ScrollReveal>
             <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-6">Need a custom security plan?</h2>

@@ -23,7 +23,7 @@ export default function Industries() {
         description="Tailored security solutions across diverse sectors, understanding the unique risks and requirements of each."
       />
 
-      <section className="py-24 bg-background relative overflow-hidden">
+      <section className="py-12 md:py-20 bg-background relative overflow-hidden">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/5 rounded-full blur-[100px] pointer-events-none" />
         
         <div className="container mx-auto px-4 relative z-10">
