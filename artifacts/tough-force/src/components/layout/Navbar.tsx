@@ -19,6 +19,7 @@ export function Navbar() {
 
   useEffect(() => {
     setIsOpen(false);
+    window.scrollTo({ top: 0, behavior: "instant" });
   }, [location]);
 
   const links = [
