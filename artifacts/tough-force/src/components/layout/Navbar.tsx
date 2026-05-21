@@ -2,7 +2,7 @@ import { Link, useLocation } from "wouter";
 import { useState, useEffect } from "react";
 import { Menu, X, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logoPath from "@/assets/logo-transparent.png";
+import logoPath from "@assets/WhatsApp_Image_2026-05-21_at_20.17.57_1779817248972.jpeg";
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);

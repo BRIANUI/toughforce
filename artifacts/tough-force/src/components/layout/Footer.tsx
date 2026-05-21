@@ -1,6 +1,6 @@
 import { Link } from "wouter";
 import { Phone, Mail, MapPin } from "lucide-react";
-import logoPath from "@/assets/logo-transparent.png";
+import logoPath from "@assets/WhatsApp_Image_2026-05-21_at_20.17.57_1779817248972.jpeg";
 
 export function Footer() {
   return (
