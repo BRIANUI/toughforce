@@ -40,31 +40,38 @@ export default function Home() {
   return (
     <div className="flex flex-col min-h-screen">
       {/* Hero Section */}
-      <section className="relative h-[90vh] min-h-[600px] flex items-center justify-center overflow-hidden">
+      <section className="relative flex items-end md:items-center justify-center overflow-hidden" style={{ minHeight: "calc(100svh - 0px)" }}>
         <div 
-          className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat"
-          style={{ backgroundImage: "url('/images/hero-bg.png')" }}
+          className="absolute inset-0 z-0 bg-no-repeat"
+          style={{
+            backgroundImage: "url('/images/hero-bg.png')",
+            backgroundSize: "cover",
+            backgroundPosition: "70% center"
+          }}
         />
-        <div className="absolute inset-0 z-0 bg-gradient-to-r from-background via-background/80 to-background/30" />
-        <div className="absolute inset-0 z-0 bg-black/40" />
+        {/* Mobile: dark gradient from bottom so text is readable */}
+        <div className="absolute inset-0 z-0 bg-gradient-to-t from-background via-background/85 to-background/30 md:hidden" />
+        {/* Desktop: gradient from left */}
+        <div className="absolute inset-0 z-0 hidden md:block bg-gradient-to-r from-background via-background/80 to-background/20" />
+        <div className="absolute inset-0 z-0 bg-black/20" />
 
-        <div className="container mx-auto px-4 relative z-10 pt-20">
+        <div className="container mx-auto px-4 relative z-10 pt-24 pb-16 md:pt-28 md:pb-24 w-full">
           <ScrollReveal>
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/20 text-primary border border-primary/30 text-sm font-semibold mb-6 uppercase tracking-wider backdrop-blur-sm">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/20 text-primary border border-primary/30 text-sm font-semibold mb-5 uppercase tracking-wider backdrop-blur-sm">
               <Shield className="h-4 w-4" />
               Elite Security Services
             </div>
-            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 tracking-tight max-w-4xl leading-tight">
+            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-5 tracking-tight max-w-4xl leading-tight">
               Professional Security Solutions <span className="text-primary">You Can Trust</span>
             </h1>
-            <p className="text-lg md:text-xl text-gray-300 max-w-2xl mb-10 leading-relaxed">
+            <p className="text-base md:text-xl text-gray-300 max-w-2xl mb-8 leading-relaxed">
               Protecting businesses, homes, institutions and communities across Kenya with reliable, professional and customized security services.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4">
-              <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 h-14 text-base">
+            <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
+              <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 h-12 md:h-14 text-base">
                 <Link href="/request-quote">Request Security Assessment <ChevronRight className="ml-2 h-5 w-5" /></Link>
               </Button>
-              <Button asChild size="lg" variant="outline" className="border-white text-white hover:bg-white/10 hover:text-white font-semibold px-8 h-14 text-base bg-transparent backdrop-blur-sm">
+              <Button asChild size="lg" variant="outline" className="border-white text-white hover:bg-white/10 hover:text-white font-semibold px-8 h-12 md:h-14 text-base bg-transparent backdrop-blur-sm">
                 <Link href="/contact">Contact Us</Link>
               </Button>
             </div>
@@ -72,8 +79,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Stats Section */}
-      <section className="py-8 md:py-12 bg-secondary border-b border-border relative z-20 -mt-8 md:-mt-12 mx-3 md:mx-auto container rounded-lg shadow-2xl">
+      {/* Stats Section — no negative margin on mobile to avoid overlap */}
+      <section className="py-8 md:py-12 bg-secondary border-b border-border relative z-20 mt-0 md:-mt-12 mx-0 md:mx-auto md:container md:rounded-lg shadow-2xl">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 px-6">
           {stats.map((stat, i) => (
             <ScrollReveal key={i} delay={i * 0.1} className="text-center group">
