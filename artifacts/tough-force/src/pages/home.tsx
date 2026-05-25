@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
 import { ScrollReveal } from "@/components/ui/scroll-reveal";
 import { AnimatedCounter } from "@/components/ui/animated-counter";
-import { Shield, ChevronRight, CheckCircle2, ShieldAlert, Users, Clock, MapPin, Search } from "lucide-react";
+import { Shield, ChevronRight, ShieldAlert, Users, Clock, MapPin, Search } from "lucide-react";
 import { useGetTestimonials, getGetTestimonialsQueryKey } from "@workspace/api-client-react";
 import useEmblaCarousel from "embla-carousel-react";
 import { useEffect } from "react";
@@ -99,78 +99,74 @@ export default function Home() {
       {/* Services Preview */}
       <section className="py-12 md:py-20 bg-background">
         <div className="container mx-auto px-4">
-          <ScrollReveal>
-            <div className="text-center mb-10 md:mb-16">
-              <h2 className="text-primary font-bold tracking-widest text-sm uppercase mb-2">Our Services</h2>
-              <h3 className="text-3xl md:text-5xl font-bold text-foreground mb-4">Comprehensive Protection</h3>
-              <p className="text-muted-foreground max-w-2xl mx-auto">Tailored security solutions designed to meet the unique challenges of your environment.</p>
-            </div>
-          </ScrollReveal>
+          <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between mb-10 md:mb-14 gap-4">
+            <ScrollReveal>
+              <h2 className="text-3xl md:text-4xl font-bold text-foreground leading-tight">
+                What we do
+              </h2>
+              <p className="text-muted-foreground mt-2 max-w-md">Physical security, technology, and consulting — deployed across Kenya.</p>
+            </ScrollReveal>
+            <ScrollReveal>
+              <Button asChild variant="outline" className="border-border text-foreground hover:bg-primary/10 hover:border-primary/50 shrink-0">
+                <Link href="/services">View all 10 services</Link>
+              </Button>
+            </ScrollReveal>
+          </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-px bg-border rounded-lg overflow-hidden border border-border">
             {servicesPreview.map((service, i) => (
-              <ScrollReveal key={i} delay={i * 0.1} direction="up">
+              <ScrollReveal key={i} delay={i * 0.05}>
                 <Link href="/services">
-                  <div className="p-8 rounded-2xl bg-card border border-border hover:border-primary/50 transition-all duration-300 h-full group relative overflow-hidden flex flex-col justify-between">
-                    <div className="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 group-hover:bg-primary/10 transition-colors" />
-                    <div>
-                      <service.icon className="h-10 w-10 text-primary mb-6 group-hover:scale-110 transition-transform duration-300" />
-                      <h4 className="text-xl font-bold text-foreground mb-3">{service.title}</h4>
-                      <p className="text-muted-foreground text-sm mb-6">{service.desc}</p>
+                  <div className="bg-card p-6 md:p-8 flex gap-5 items-start hover:bg-secondary transition-colors group h-full">
+                    <div className="shrink-0 w-10 h-10 rounded-md bg-background border border-border flex items-center justify-center group-hover:border-primary/50 transition-colors">
+                      <service.icon className="h-5 w-5 text-primary" />
                     </div>
-                    <span className="inline-flex items-center text-primary text-sm font-semibold group-hover:translate-x-2 transition-transform">
-                      Learn more <ChevronRight className="h-4 w-4 ml-1" />
-                    </span>
+                    <div className="min-w-0">
+                      <h4 className="text-base font-semibold text-foreground mb-1 group-hover:text-primary transition-colors">{service.title}</h4>
+                      <p className="text-muted-foreground text-sm leading-relaxed">{service.desc}</p>
+                    </div>
+                    <ChevronRight className="h-4 w-4 text-muted-foreground/40 shrink-0 mt-1 group-hover:text-primary group-hover:translate-x-1 transition-all" />
                   </div>
                 </Link>
               </ScrollReveal>
             ))}
           </div>
-          
-          <div className="text-center mt-12">
-            <Button asChild variant="outline" className="border-primary/50 text-foreground hover:bg-primary/10">
-              <Link href="/services">View All Services</Link>
-            </Button>
-          </div>
         </div>
       </section>
 
       {/* About Teaser */}
-      <section className="py-12 md:py-20 bg-secondary">
+      <section className="py-12 md:py-20 bg-secondary border-y border-border">
         <div className="container mx-auto px-4">
-          <div className="flex flex-col lg:flex-row items-center gap-8 md:gap-16">
+          <div className="flex flex-col lg:flex-row items-center gap-8 md:gap-14">
             <div className="w-full lg:w-1/2">
               <ScrollReveal direction="right">
-                <div className="relative rounded-2xl overflow-hidden aspect-[4/3] border border-border">
-                  <img src="/images/about-team.png" alt="Security Team" className="w-full h-full object-cover" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-60" />
+                <div className="relative rounded-lg overflow-hidden aspect-[4/3] border border-border">
+                  <img src="/images/about-team.png" alt="Tough Force Security Team" className="w-full h-full object-cover" />
                 </div>
               </ScrollReveal>
             </div>
             <div className="w-full lg:w-1/2">
               <ScrollReveal direction="left">
-                <h2 className="text-primary font-bold tracking-widest text-sm uppercase mb-2">About Us</h2>
-                <h3 className="text-3xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
-                  Unwavering Commitment to Your Security
-                </h3>
-                <p className="text-muted-foreground text-lg mb-6 leading-relaxed">
-                  Tough Force Security is a professional private security company committed to delivering reliable, customized and high-quality security solutions across Kenya.
+                <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4 leading-tight">
+                  Based in Kenya.<br />Operating nationwide.
+                </h2>
+                <p className="text-muted-foreground text-base mb-8 leading-relaxed">
+                  Tough Force Security is a Kenyan private security firm headquartered at Ibada Plaza, Nairobi. We deploy manned guards, vehicle patrols, and surveillance systems across all 47 counties — with a command center that runs 24 hours a day, every day of the year.
                 </p>
-                <ul className="space-y-4 mb-8">
+                <div className="grid grid-cols-3 gap-4 mb-8 border-t border-border pt-6">
                   {[
-                    "Highly trained and vetted personnel",
-                    "Advanced security technology integration",
-                    "24/7 emergency response and support",
-                    "Nationwide coverage across 47 counties"
-                  ].map((item, i) => (
-                    <li key={i} className="flex items-center gap-3 text-gray-300">
-                      <CheckCircle2 className="h-5 w-5 text-primary shrink-0" />
-                      <span>{item}</span>
-                    </li>
+                    { value: "15+", label: "Years in operation" },
+                    { value: "1,200+", label: "Active personnel" },
+                    { value: "47", label: "Counties covered" },
+                  ].map((s, i) => (
+                    <div key={i}>
+                      <div className="text-2xl font-bold text-primary">{s.value}</div>
+                      <div className="text-xs text-muted-foreground mt-0.5">{s.label}</div>
+                    </div>
                   ))}
-                </ul>
+                </div>
                 <Button asChild className="bg-primary hover:bg-primary/90 text-primary-foreground">
-                  <Link href="/about">Discover Our Story</Link>
+                  <Link href="/about">About the company</Link>
                 </Button>
               </ScrollReveal>
             </div>
@@ -249,17 +245,26 @@ export default function Home() {
       </section>
 
       {/* CTA */}
-      <section className="py-14 md:py-24 bg-primary relative overflow-hidden">
+      <section className="py-14 md:py-20 bg-primary relative overflow-hidden">
         <div className="absolute inset-0 bg-[url('/images/hero-bg.png')] bg-cover bg-center opacity-10 mix-blend-overlay" />
-        <div className="container mx-auto px-4 text-center relative z-10">
+        <div className="container mx-auto px-4 relative z-10">
           <ScrollReveal>
-            <h2 className="text-3xl md:text-5xl font-bold text-primary-foreground mb-6">Ready to secure your business?</h2>
-            <p className="text-primary-foreground/80 text-lg md:text-xl max-w-2xl mx-auto mb-10">
-              Contact us today for a comprehensive security assessment and customized solution.
-            </p>
-            <Button asChild size="lg" className="bg-background text-foreground hover:bg-background/90 font-bold px-8 h-14 text-lg border border-transparent hover:border-border">
-              <Link href="/request-quote">Get a Free Quote</Link>
-            </Button>
+            <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-8">
+              <div>
+                <h2 className="text-2xl md:text-4xl font-bold text-primary-foreground mb-3">Book a site walkthrough</h2>
+                <p className="text-primary-foreground/75 text-base max-w-xl">
+                  A Tough Force consultant will visit your premises, assess your risks, and give you a written security proposal — at no charge.
+                </p>
+              </div>
+              <div className="flex flex-col sm:flex-row gap-3 shrink-0">
+                <Button asChild size="lg" className="bg-background text-foreground hover:bg-background/90 font-bold px-8 h-12">
+                  <Link href="/request-quote">Request a quote</Link>
+                </Button>
+                <Button asChild size="lg" variant="outline" className="border-white/40 text-white hover:bg-white/10 font-semibold px-8 h-12 bg-transparent">
+                  <a href="tel:+254711082124">Call 0711 082 124</a>
+                </Button>
+              </div>
+            </div>
           </ScrollReveal>
         </div>
       </section>
