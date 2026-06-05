@@ -1,4 +1,4 @@
-import { Switch, Route, Router as WouterRouter } from "wouter";
+import { Switch, Route, Router as WouterRouter, useLocation } from "wouter";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -14,10 +14,12 @@ import Industries from "@/pages/industries";
 import FAQ from "@/pages/faq";
 import Contact from "@/pages/contact";
 import RequestQuote from "@/pages/request-quote";
+import Gallery from "@/pages/gallery";
+import AdminPage from "@/pages/admin/index";
 
 const queryClient = new QueryClient();
 
-function Router() {
+function MainLayout() {
   return (
     <div className="min-h-screen flex flex-col w-full bg-background text-foreground font-sans">
       <Navbar />
@@ -27,6 +29,7 @@ function Router() {
           <Route path="/about" component={About} />
           <Route path="/services" component={Services} />
           <Route path="/industries" component={Industries} />
+          <Route path="/gallery" component={Gallery} />
           <Route path="/faq" component={FAQ} />
           <Route path="/contact" component={Contact} />
           <Route path="/request-quote" component={RequestQuote} />
@@ -39,12 +42,20 @@ function Router() {
   );
 }
 
+function RootRouter() {
+  const [location] = useLocation();
+  if (location === "/admin" || location.startsWith("/admin/")) {
+    return <AdminPage />;
+  }
+  return <MainLayout />;
+}
+
 function App() {
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
-          <Router />
+          <RootRouter />
         </WouterRouter>
         <Toaster />
       </TooltipProvider>

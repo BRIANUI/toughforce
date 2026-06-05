@@ -1,8 +1,10 @@
 import { PageHeader } from "@/components/layout/PageHeader";
 import { ScrollReveal } from "@/components/ui/scroll-reveal";
 import { CheckCircle2, Target, Eye, ShieldCheck, HeartHandshake, Zap, Users } from "lucide-react";
+import { useSiteImage } from "@/lib/use-site-images";
 
 export default function About() {
+  const aboutTeam = useSiteImage("about_team");
   const values = [
     { title: "Integrity", icon: ShieldCheck, desc: "We act with honesty and adhere to the highest standards of moral and ethical values." },
     { title: "Teamwork", icon: Users, desc: "We collaborate seamlessly to deliver superior security solutions." },
@@ -27,7 +29,7 @@ export default function About() {
               <ScrollReveal direction="right">
                 <div className="relative rounded-2xl overflow-hidden aspect-[4/3] border border-border p-2 bg-card">
                   <div className="w-full h-full rounded-xl overflow-hidden relative">
-                    <img src="/images/about-team.png" alt="Professional Security Team" className="w-full h-full object-cover" />
+                    <img src={aboutTeam} alt="Professional Security Team" className="w-full h-full object-cover" />
                   </div>
                 </div>
               </ScrollReveal>

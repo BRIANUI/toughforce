@@ -3,25 +3,26 @@ import { ScrollReveal } from "@/components/ui/scroll-reveal";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
 import { Shield, Search, BellRing, Building2, Home, Car, CalendarDays, UserCheck, Lock, Lightbulb, ChevronRight } from "lucide-react";
+import { useSiteImage } from "@/lib/use-site-images";
 
-const featured = [
+const featuredBase = [
   {
     title: "Manned Guarding",
     desc: "Uniformed, vetted security officers deployed at your site for access control, perimeter checks, and rapid incident response. Officers are trained in first aid, conflict de-escalation, and emergency procedures.",
     icon: Shield,
-    image: "/images/service-manned-guarding.png"
+    imageKey: "service_manned_guarding" as const,
   },
   {
     title: "Corporate Security",
     desc: "Front-of-house security that integrates with your corporate culture. Covers executive protection, visitor management, and internal asset security — presented professionally at all times.",
     icon: Building2,
-    image: "/images/service-corporate.png"
+    imageKey: "service_corporate" as const,
   },
   {
     title: "VIP Protection",
     desc: "Close-protection officers for high-profile individuals, executives, and dignitaries. Includes advance reconnaissance, secure transport coordination, and discreet personal escort.",
     icon: UserCheck,
-    image: "/images/service-vip.png"
+    imageKey: "service_vip" as const,
   },
 ];
 
@@ -64,6 +65,11 @@ const standard = [
 ];
 
 export default function Services() {
+  const img0 = useSiteImage("service_manned_guarding");
+  const img1 = useSiteImage("service_corporate");
+  const img2 = useSiteImage("service_vip");
+  const featuredImages = [img0, img1, img2];
+
   return (
     <div className="flex flex-col min-h-screen">
       <PageHeader
@@ -75,12 +81,12 @@ export default function Services() {
       <section className="py-12 md:py-20 bg-background">
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {featured.map((service, i) => (
+            {featuredBase.map((service, i) => (
               <ScrollReveal key={i} delay={i * 0.08} direction="up">
                 <div className="group rounded-lg bg-card border border-border overflow-hidden h-full flex flex-col hover:border-primary/40 transition-colors">
                   <div className="h-44 overflow-hidden relative">
                     <img
-                      src={service.image}
+                      src={featuredImages[i]}
                       alt={service.title}
                       className="w-full h-full object-cover group-hover:scale-103 transition-transform duration-500"
                     />

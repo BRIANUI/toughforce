@@ -27,6 +27,7 @@ export function Navbar() {
     { href: "/about", label: "About Us" },
     { href: "/services", label: "Services" },
     { href: "/industries", label: "Industries" },
+    { href: "/gallery", label: "Gallery" },
     { href: "/faq", label: "FAQ" },
     { href: "/contact", label: "Contact" },
   ];

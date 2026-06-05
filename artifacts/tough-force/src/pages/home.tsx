@@ -6,8 +6,11 @@ import { Shield, ChevronRight, ShieldAlert, Users, Clock, MapPin, Search } from 
 import { useGetTestimonials, getGetTestimonialsQueryKey } from "@workspace/api-client-react";
 import useEmblaCarousel from "embla-carousel-react";
 import { useEffect } from "react";
+import { useSiteImage } from "@/lib/use-site-images";
 
 export default function Home() {
+  const heroBg = useSiteImage("hero_bg");
+  const aboutTeam = useSiteImage("about_team");
   const { data: testimonials } = useGetTestimonials({ query: { queryKey: getGetTestimonialsQueryKey() } });
   const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true });
 
@@ -44,7 +47,7 @@ export default function Home() {
         <div 
           className="absolute inset-0 z-0 bg-no-repeat"
           style={{
-            backgroundImage: "url('/images/hero-bg.png')",
+            backgroundImage: `url('${heroBg}')`,
             backgroundSize: "cover",
             backgroundPosition: "70% center"
           }}
@@ -141,7 +144,7 @@ export default function Home() {
             <div className="w-full lg:w-1/2">
               <ScrollReveal direction="right">
                 <div className="relative rounded-lg overflow-hidden aspect-[4/3] border border-border">
-                  <img src="/images/about-team.png" alt="Tough Force Security Team" className="w-full h-full object-cover" />
+                  <img src={aboutTeam} alt="Tough Force Security Team" className="w-full h-full object-cover" />
                 </div>
               </ScrollReveal>
             </div>
@@ -246,7 +249,7 @@ export default function Home() {
 
       {/* CTA */}
       <section className="py-14 md:py-20 bg-primary relative overflow-hidden">
-        <div className="absolute inset-0 bg-[url('/images/hero-bg.png')] bg-cover bg-center opacity-10 mix-blend-overlay" />
+        <div className="absolute inset-0 bg-cover bg-center opacity-10 mix-blend-overlay" style={{ backgroundImage: `url('${heroBg}')` }} />
         <div className="container mx-auto px-4 relative z-10">
           <ScrollReveal>
             <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-8">
